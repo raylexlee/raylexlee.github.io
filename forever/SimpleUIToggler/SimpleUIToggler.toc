@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Simple UI Toggler
+## Notes: Toggle visibility of Minimap, Chat, Quest Tracker, Action Bars, Menu, Bags, and adjust UI Scale
+## Author: Raylex Lee
+## Version: 1.2
+## SavedVariables: SimpleUITogglerDB
+
+SimpleUIToggler.lua
+

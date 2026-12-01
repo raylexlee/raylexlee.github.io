@@ -1,0 +1,12 @@
+# Linux & Editor temporary files
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Packaged releases & WoW backups
+*.zip
+*.tar.gz
+*.bak
+
