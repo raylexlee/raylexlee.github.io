@@ -46,7 +46,7 @@ def main():
     
     names_file = f"{game_name}_extracted.txt" # 讀取該遊戲的名字清單 (如 TheSevenRealms_extracted.txt)
     voice_file = "voiceGender.txt"
-    output_file = f"{game_name}_3col.txt"     # 輸出該遊戲的 3 欄位設定檔 (如 TheSevenRealms_3col.txt)
+    output_file = f"{game_name}.txt"     # 輸出該遊戲的 2 欄位設定檔 (如 TheSevenRealms.txt)
     
     if not os.path.exists(names_file):
         print(f"❌ Error: 找不到該遊戲的名字來源檔: {names_file}")
@@ -92,16 +92,15 @@ def main():
                 assigned_voice = female_voices[f_idx % len(female_voices)]
                 f_idx += 1
                 
-            # 第一欄保持單一空格，對齊你的 Vim 工作流
-            results.append(f" {full_name} {assigned_voice}")
+            results.append(f"{full_name} {assigned_voice}")
             print(f"  ↳ [Match] {full_name:25} -> {gender:6} -> {assigned_voice}")
 
-    # 寫入成 3-column Vim 初始檔
+    # 寫入成 2-column Vim 初始檔
     with open(output_file, "w", encoding="utf-8") as f:
         for item in results:
             f.write(item + "\n")
             
-    print(f"\n✅ 成功！已為 [{game_name}] 生成 3 欄位初始檔: {output_file}")
+    print(f"\n✅ 成功！已為 [{game_name}] 生成 2 欄位初始檔: {output_file}")
 
 if __name__ == "__main__":
     main()
