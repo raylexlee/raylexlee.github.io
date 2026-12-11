@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 import sys
 import time
 import subprocess
@@ -48,7 +49,7 @@ def main():
     TARGET_URL = f"http://127.0.0.1:8157/ztts.html?game={GAME_NAME}"
     EDGE_EXE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
     DEBUG_PORT = 9222
-    USER_DATA_DIR = r"C:\Users\Raylex Lee\edge-debug-profile"
+    USER_DATA_DIR = str(Path.home() / "edge-debug-profile")
 
     print(f"[TTS 主程式] 正在啟動獨立偵錯 Edge 並加載設定: {TARGET_URL}")
     
