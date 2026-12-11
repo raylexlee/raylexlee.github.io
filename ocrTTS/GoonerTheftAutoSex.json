@@ -1,0 +1,24 @@
+{
+  "game": "GTAS",
+  "regions": {
+    "speaker": {
+      "box": [138, 721, 235, 46],
+      "fontColor": "w",
+      "bgColor": "p"
+    },
+    "dialogue": {
+      "box": [143, 816, 1474, 176] ,
+      "fontColor": "w",
+      "bgColor": "k"
+    }
+  },
+  "characterMap": {
+    "Narrator": "Ryan",
+    "JONY": "William",
+    "DMITRI": "Brian",
+    "CHOLE" : "Sonia",
+    "ROBBER_2": "Eric",
+    "ROBBER_7": "Andrew"
+  }
+}
+
