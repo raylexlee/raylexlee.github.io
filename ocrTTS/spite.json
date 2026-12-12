@@ -1,0 +1,28 @@
+{
+  "game": "Spite",
+  "regions": {
+    "speaker": {
+      "box": [350, 741, 187, 36],
+      "fontColor": "w",
+      "bgColor": "k"
+    },
+    "dialogue": {
+      "box": [363, 820, 1091, 137],
+      "fontColor": "w",
+      "bgColor": "k"
+    }
+  },
+  "characterMap": {
+    "Narrator": "Ryan",
+    "RAY_LEE": "William",
+    "SHANE_LEE" : "Eric",
+    "JULIENNE": "Emma",
+    "APUS": "Natasha",
+    "JINNY": "Sonia",
+    "CHERIN": "Emily",
+    "SIA": "Aria",
+    "BONNIE": "Molly",
+    "SLEAZY_MID" : "Christopher",
+    "HELENA": "Yan"
+  }
+}
