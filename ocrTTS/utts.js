@@ -126,6 +126,7 @@ window.getSpeakerMsg = function(text) {
 }
 window.prepare2speak = function(speaker, msg) {
     if (msg.length === 0) return;
-    window.changeVoiceBySpeaker(speaker.replace(' ','_'));
+   // window.changeVoiceBySpeaker(speaker.replace(' ','_'));
+    window.changeVoiceBySpeaker(speaker.split(' ')[0]);
     window.speak(msg)
 }

@@ -14,15 +14,15 @@
   },
   "characterMap": {
     "Narrator": "Ryan",
-    "RAY_LEE": "William",
-    "SHANE_LEE" : "Eric",
+    "RAY": "William",
+    "SHANE" : "Eric",
     "JULIENNE": "Emma",
     "APUS": "Natasha",
     "JINNY": "Sonia",
     "CHERIN": "Emily",
     "SIA": "Aria",
     "BONNIE": "Molly",
-    "SLEAZY_MID" : "Christopher",
+    "SLEAZY" : "Christopher",
     "HELENA": "Yan"
   }
 }
