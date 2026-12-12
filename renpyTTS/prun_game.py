@@ -119,19 +119,19 @@ def main():
     # 10ms 高頻輪詢迴圈
     try:
 
-	server = socket.socket()
-	server.bind(("127.0.0.1", 5000))
-	server.listen(1)
+        server = socket.socket()
+        server.bind(("127.0.0.1", 5000))
+        server.listen(1)
 
-	conn, _ = server.accept()
+        conn, _ = server.accept()
 
-	while True:
-	    data = conn.recv(4096)
-	    text = data.decode()
-	    safe_text = text.replace('"', '\\"').replace("'", "\\'")
-	    if text:
-	            print(f"【播放語音】: {text}")
-		    execute_js_via_cdp(f"window.prepare2speak('{safe_text}');")
+        while True:
+            data = conn.recv(4096)
+            text = data.decode()
+            safe_text = text.replace('"', '\\"').replace("'", "\\'")
+            if text:
+                print(f"【播放語音】: {text}")
+                execute_js_via_cdp(f"window.prepare2speak('{safe_text}');")
                         
     except KeyboardInterrupt:
         game_process.terminate()
