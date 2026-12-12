@@ -253,7 +253,7 @@ def main():
     keyboard.add_hotkey("f9", reset_colors)
 
     # Register action & color hotkeys
-    keyboard.add_hotkey("a", on_a)
+    keyboard.add_hotkey("0", on_a)
     keyboard.add_hotkey("s", on_s)
     keyboard.add_hotkey("d", on_d)
 
