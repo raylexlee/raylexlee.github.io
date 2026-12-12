@@ -1,5 +1,5 @@
 {
-  "game": "",
+  "game": "SexCoachHotYoga",
   "regions": {
     "speaker": {
       "box": [227, 486, 189, 33],
@@ -20,7 +20,7 @@
     "THELMA": "Emily",
     "HILDA": "Aria",
     "SAMATHA": "Emma",
-    "ANNA": "	Yan",
+    "ANNA": "Yan",
     "SONIA": "Ava"
   }
 }
