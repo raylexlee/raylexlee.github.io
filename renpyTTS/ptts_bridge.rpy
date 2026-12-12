@@ -1,3 +1,8 @@
+import socket
+
+sock = socket.socket()
+sock.connect(("127.0.0.1", 5000))
+
 init -1 python:
     def custom_neural_tts_speak(what):
 
@@ -6,7 +11,7 @@ init -1 python:
         return
 
      try:
-        print(clean_text.replace('\n','~'), flush=True)
+        sock.sendall((clean_text.replace('\n','~')).encode())
      except:
         pass
 

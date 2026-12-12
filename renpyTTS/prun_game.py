@@ -6,6 +6,7 @@ import subprocess
 import json
 import urllib.request
 from websocket import create_connection
+import socket
 
 def detect_game_name():
     """
@@ -110,19 +111,27 @@ def main():
             ws.close()
             sys.exit(1)
 
-    game_process = subprocess.Popen([game_exe_path], stdout=subprocess.PIPE, text=True)
+    game_process = subprocess.Popen([game_exe_path])
     print(f"🎉 萬用雙核心同步成功！【{GAME_NAME}】語音姬已就緒。")
 
     last_assigned_voice = ""
 
     # 10ms 高頻輪詢迴圈
     try:
-        for line in game_process.stdout:
-                        text = line 
-                        safe_text = text.replace('"', '\\"').replace("'", "\\'")
-                        if text:
-                            print(f"【播放語音】: {text}")
-                            execute_js_via_cdp(f"window.prepare2speak('{safe_text}');")
+
+	server = socket.socket()
+	server.bind(("127.0.0.1", 5000))
+	server.listen(1)
+
+	conn, _ = server.accept()
+
+	while True:
+	    data = conn.recv(4096)
+	    text = data.decode()
+	    safe_text = text.replace('"', '\\"').replace("'", "\\'")
+	    if text:
+	            print(f"【播放語音】: {text}")
+		    execute_js_via_cdp(f"window.prepare2speak('{safe_text}');")
                         
     except KeyboardInterrupt:
         game_process.terminate()
