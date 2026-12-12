@@ -1,9 +1,8 @@
-import socket
-
-sock = socket.socket()
-sock.connect(("127.0.0.1", 5000))
-
 init -1 python:
+    import socket
+
+    sock = socket.socket()
+    sock.connect(("127.0.0.1", 5000))
     def custom_neural_tts_speak(what):
 
      clean_text = str(renpy.substitute(what))
