@@ -1,0 +1,27 @@
+{
+  "game": "",
+  "regions": {
+    "speaker": {
+      "box": [227, 486, 189, 33],
+      "fontColor": "w",
+      "bgColor": "r"
+    },
+    "dialogue": {
+      "box": [216, 555, 848, 80],
+      "fontColor": "w",
+      "bgColor": "k"
+    }
+  },
+  "characterMap": {
+    "Narrator": "Ryan",
+    "ADAM": "William",
+    "THE_MIND": "Brian",
+    "RACHEL" : "Sonia",
+    "THELMA": "Emily",
+    "HILDA": "Aria",
+    "SAMATHA": "Emma",
+    "ANNA": "	Yan",
+    "SONIA": "Ava"
+  }
+}
+
