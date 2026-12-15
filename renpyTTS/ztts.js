@@ -108,7 +108,7 @@ window.getSpeakerMsg = function(text) {
        speaker = 'Narrator';
        msg = b[0];
     } else {
-       const testSpeaker = b[0].replace(' ','_');
+       const testSpeaker = b[0].replaceAll(' ','_');
        if (testSpeaker in window.characterMap) {
          let last = 1;
          msg = b[last];
