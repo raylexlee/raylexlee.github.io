@@ -1,0 +1,19 @@
+{
+  "game": "Spite",
+  "regions": {
+    "speaker": {
+      "box": [165, 865, 99, 47],
+      "fontColor": "w",
+      "bgColor": "k"
+    },
+    "dialogue": {
+      "box": [159, 927, 1571, 83],
+      "fontColor": "w",
+      "bgColor": "k"
+    }
+  },
+  "characterMap": {
+    "Narrator": "William",
+    "Ray": "William"
+  }
+}
