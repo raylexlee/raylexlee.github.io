@@ -254,8 +254,8 @@ def main():
 
     # Register action & color hotkeys
     keyboard.add_hotkey("0", on_a)
-    keyboard.add_hotkey("s", on_s)
-    keyboard.add_hotkey("d", on_d)
+    keyboard.add_hotkey("8", on_s)
+    keyboard.add_hotkey("9", on_d)
 
     for code in COLOR_MAP:
         keyboard.add_hotkey(code, lambda c=code: set_bg_color(c))
