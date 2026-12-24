@@ -5,13 +5,13 @@ window.getSpeakerMsg = function(text) {
     msg = b.join(' ')
     let i;
     for (i=0; i < b.length; i++) {
-       if (b[i] in characterMap) {
-          speaker = b[i];
-         if ( (i+1) < b.length) msg = b[i+1];
+       if (b[i].replaceAll(' ','_') in characterMap) {
+          speaker = b[i].replaceAll(' ','_');
+         if ( (i+1) < b.length) msg = b.slice(i+1,).join(' ');
          break;
        }
     }
     msg = msg.replaceAll('~','');
-    return [speaker, msg]
+    return [speaker, msg.replaceAll('~',' ')]
 }
 
