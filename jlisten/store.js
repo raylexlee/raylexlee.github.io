@@ -207,7 +207,8 @@ function getLast14Dates(weekday = -1) {
     const d = new Date();
     const yStart = d.getFullYear() - 1;
     const mStart = d.getMonth() + 1;  
-    const start = `${yStart}${String(mStart).padStart(2,'0')}01`;
+//    const start = `${yStart}${String(mStart).padStart(2,'0')}01`;
+    const start = (lastPeriod == 'Hongkongstory') ? '20250901' : '20251001';
     switch (weekday) {
         case 7:
             targetDays = [1, 2, 3, 4, 5];
